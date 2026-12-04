@@ -63,6 +63,6 @@ jobs:
 
       - name: Upload Slither results
         if: always() && hashFiles('slither-results.sarif') != ''
-        uses: github/codeql-action/upload-sarif@313a0b99225f41fe3a5666e8fa7b2d8048c194ec # v4
+        uses: github/codeql-action/upload-sarif@7bac640ac6f64ac363059485c29a32930e1abf66 # v4
         with:
           sarif_file: slither-results.sarif
